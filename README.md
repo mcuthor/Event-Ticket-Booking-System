@@ -73,8 +73,11 @@ not twice, and returns seats.
 
 ## Screenshots
 
-_Add screenshots of: login, events dashboard with filters, booking modal, My Bookings, admin page._
-(Place images in `docs/screenshots/` and link them here.)
+<img width="1162" height="531" alt="image" src="https://github.com/user-attachments/assets/3f6a7795-9a98-4c93-8973-1534b1463bea" />
+
+<img width="897" height="756" alt="image" src="https://github.com/user-attachments/assets/68d046af-3d0a-4d3c-b6e9-893691cdf1ab" />
+
+<img width="892" height="690" alt="image" src="https://github.com/user-attachments/assets/8fd17c1f-6a4d-428c-9ce2-cd12ab64c55e" />
 
 ## My AI Usage
 
