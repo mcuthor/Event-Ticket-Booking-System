@@ -86,8 +86,3 @@ _Add screenshots of: login, events dashboard with filters, booking modal, My Boo
 - **Reflection:** _what AI sped up, what you had to correct, what you learned._
 
 Chat history is in [`prompts/`](./prompts).
-
-## Deployment (optional)
-
-Because it uses a local SQLite file, deploy on a host with a persistent disk (Render, Railway, Fly.io, a VPS)
-rather than serverless platforms like Vercel.
